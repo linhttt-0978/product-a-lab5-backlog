@@ -18,7 +18,7 @@
 | GitHub Project (public) | https://github.com/users/linhttt-0978/projects/1 |
 | Báo cáo HTML của skill SWP | [`swp-report/estimate-swp-report.html`](swp-report/estimate-swp-report.html) — xem bản render: https://htmlpreview.github.io/?https://github.com/linhttt-0978/product-a-lab5-backlog/blob/main/swp-report/estimate-swp-report.html |
 
-Repo, Project và báo cáo HTML đều đã được mở thử trong cửa sổ ẩn danh, không đăng nhập GitHub.
+Kiểm tra ngày 2026-12-16: repo, Project và báo cáo HTML đều mở được khi không đăng nhập (truy cập không kèm token đều trả HTTP 200). Người nộp mở lại bằng cửa sổ ẩn danh trước khi nộp.
 
 ## Cấu trúc repo
 
